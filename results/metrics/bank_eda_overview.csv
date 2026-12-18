@@ -1,0 +1,11 @@
+,dtype,missing,unique,role
+CreditScore,int64,0,460,numeric
+Geography,str,0,3,categorical
+Gender,str,0,2,categorical
+Age,int64,0,70,numeric
+Tenure,int64,0,11,numeric
+Balance,float64,0,6382,numeric
+NumOfProducts,int64,0,4,numeric
+HasCrCard,int64,0,2,numeric
+IsActiveMember,int64,0,2,numeric
+EstimatedSalary,float64,0,9999,numeric

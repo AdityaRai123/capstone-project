@@ -1,0 +1,5 @@
+NumOfProducts as category,Age^2,PR-AUC,ROC-AUC
+False,False,0.467±0.020,0.763
+True,False,0.617±0.019,0.831
+False,True,0.536±0.022,0.782
+True,True,0.653±0.017,0.841

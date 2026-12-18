@@ -1,0 +1,17 @@
+{
+  "id": "20261218-233829_telco_app",
+  "dataset": "telco",
+  "source": "app",
+  "created": "2026-12-18T23:38:29",
+  "models": [
+    "logreg",
+    "tree"
+  ],
+  "strategies": [
+    "weight"
+  ],
+  "seeds": [
+    42
+  ],
+  "n_folds": 5
+}

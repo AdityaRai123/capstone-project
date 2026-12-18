@@ -1,0 +1,25 @@
+{
+  "id": "20261218-233029_telco_cli",
+  "dataset": "telco",
+  "source": "cli",
+  "created": "2026-12-18T23:38:26",
+  "models": [
+    "catboost",
+    "lgbm",
+    "logreg",
+    "rf",
+    "stacking",
+    "tree",
+    "voting",
+    "xgb"
+  ],
+  "strategies": [
+    "none",
+    "smote",
+    "weight"
+  ],
+  "seeds": [
+    42
+  ],
+  "n_folds": 5
+}
